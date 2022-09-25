@@ -1,1 +1,0 @@
-Como conectar desde una maquina con Linux
