@@ -11,34 +11,33 @@ Este pagina indica los pasos para conectar a nuestro servicio de IP Publica Fija
 
 Ingresar al directorio
 
-/etc/wireguard
+**_/etc/wireguard_**
 
 en este momento se va a crear la llave privada con el siguiente comando (preferentemente como usuario root)
 
-wg genkey | tee /etc/wireguard/private.key
+_**wg genkey | tee /etc/wireguard/private.key**_
 
-chmod go= /etc/wireguard/private.key
+_**chmod go= /etc/wireguard/private.key**_
 
 El comando anterior elimina cualquier permiso en el archivo para usuarios y grupos que no sean el usuario raíz para garantizar que solo él pueda acceder a la clave privada.
 
 
 Luego ya existiendo la clave privada se procede a crear la clave publica
 
-cat /etc/wireguard/private.key | wg pubkey | tee /etc/wireguard/public.key
+_**cat /etc/wireguard/private.key | wg pubkey | tee /etc/wireguard/public.key**_
 
 Luego para ver los archivos creados hacer un ls -la en el directorio /etc/wireguard
 
-cd /etc/wireguard
-ls -al
+_**cd /etc/wireguard**_
+_**ls -al**_
 
 -rw-------   1 root root    45 jun 19 20:54 private
+
 -rw-------   1 root root    45 jun 19 20:54 public
-
-
 
 
 Crear un archivo con este nombre en el siguiente directorio
 
-/etc/wireguard
+_**/etc/wireguard**_
 
 con el siguiente contenido
