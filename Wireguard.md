@@ -77,4 +77,6 @@ En el campo, Address = - esta direccion sera asignada al momento de la contratac
 
 En la seccion **[Peer]** todo lo que aparece es de produccion por lo tanto puede ser usando tal como se muestra
 
+Por ultimo iniciar el servicio con el siguiente comando
 
+_**wg-quick up wg0**_
