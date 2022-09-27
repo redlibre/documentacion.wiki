@@ -32,11 +32,10 @@ Luego para ver los archivos creados hacer un _ls -la_ en el directorio /etc/wire
 
 >_**cd /etc/wireguard**_
 >_**ls -al**_
-
->-rw-------   1 root root    45 jun 19 20:54 private
-
->-rw-------   1 root root    45 jun 19 20:54 public
-
+```
+-rw-------   1 root root    45 jun 19 20:54 private
+-rw-------   1 root root    45 jun 19 20:54 public
+```
 
 Crear un archivo con este nombre en el siguiente directorio
 
