@@ -62,8 +62,11 @@ En el campo , PrivateKey = - debe especificar la clave privada que se genero en 
 
 /etc/wireguard/private
 
-En el campo, Address = - esta direccion sera asignada al momento de la contratacion
+En el campo, Address = - esta direccion sera asignada al momento de la contratacion momento en el cual se le requerira el contenido del archivo
 
+> /etc/wireguard/public.key
+
+Para que lo registremos como usuario.
 
 En la seccion **[Peer]** todo lo que aparece es de produccion por lo tanto puede ser usando tal como se muestra
 
@@ -71,11 +74,11 @@ Por ultimo iniciar el servicio con el siguiente comando
 
 _**wg-quick up wg0**_
 
-y verificar de que la nueva intefase wg0 se encuentra activa y conectada a la red, ejecute este comando 
+y verificar de que la nueva intefaz wg0 se encuentra activa y conectada a la red, ejecute este comando 
 
 > _**wg**_
 
-y compare la informacion que aparecera por pantalla con esta salida
+y compare la información que aparecera por pantalla con esta salida
 
 ```
  peer: 4MknZteup+Q9NC27mYQIBkYYxyX6aNDtOvVnm2vDUws=
