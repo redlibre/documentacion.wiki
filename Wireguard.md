@@ -83,7 +83,7 @@ _**wg-quick up wg0**_
 
 y verificar de que la nueva intefase wg0 se encuentra activa y conectada a la red, ejecute este comando 
 
-_**wg**_
+> _**wg**_
 
 y compare la informacion que aparecera por pantalla con esta salida
 
