@@ -41,3 +41,29 @@ Crear un archivo con este nombre en el siguiente directorio
 _**/etc/wireguard**_
 
 con el siguiente contenido
+
+###########################
+[Interface]
+PrivateKey = el_contenido_del_archivo_private
+Address = 10.X.Y.Z/24
+DNS = 8.8.8.8
+
+[Peer]
+PublicKey = 4MknZteup+Q9NC27mYQIBkYYxyX6aNDtOvVnm2vDUws= 
+AllowedIPs = 0.0.0.0/0
+Endpoint = 190.97.171.10:52962
+PersistentKeepalive = 30
+#############################
+
+Con respecto a la seccion, [Interface]
+
+En el campo , PrivateKey = - debe especificar la clave privada que se genero en el paso previo y que se encuentra en el archivo
+
+/etc/wireguard/private
+
+En el campo, Address = - esta direccion sera asignada al momento de la contratacion
+
+
+En la seccion [Peer] todo lo que aparece es de produccion por lo tanto puede ser usando tal como se muestra
+
+
