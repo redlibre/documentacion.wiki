@@ -64,7 +64,7 @@ _PersistentKeepalive = 30_
 
 #############################
 
-Con respecto a la seccion, [Interface]
+Con respecto a la seccion, **[Interface]**
 
 En el campo , PrivateKey = - debe especificar la clave privada que se genero en el paso previo y que se encuentra en el archivo
 
@@ -73,6 +73,6 @@ En el campo , PrivateKey = - debe especificar la clave privada que se genero en 
 En el campo, Address = - esta direccion sera asignada al momento de la contratacion
 
 
-En la seccion [Peer] todo lo que aparece es de produccion por lo tanto puede ser usando tal como se muestra
+En la seccion **[Peer]** todo lo que aparece es de produccion por lo tanto puede ser usando tal como se muestra
 
 
