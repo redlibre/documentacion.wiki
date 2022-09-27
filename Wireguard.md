@@ -87,9 +87,11 @@ y verificar de que la nueva intefase wg0 se encuentra activa y conectada a la re
 
 y compare la informacion que aparecera por pantalla con esta salida
 
+```
  peer: 4MknZteup+Q9NC27mYQIBkYYxyX6aNDtOvVnm2vDUws=
    endpoint: 190.97.171.10:52962
    allowed ips: 0.0.0.0/0
    latest handshake: 4 seconds ago
    transfer: 15.23 KiB received, 23.57 KiB sent
    persistent keepalive: every 30 seconds
+```
