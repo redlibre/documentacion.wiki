@@ -5,11 +5,13 @@ Wireguard Linux
 
 Este pagina indica los pasos para conectar a nuestro servicio de IP Publica Fija via cliente Wireguard desde una maquina con Debian 11 Bullseye
 
+En primer lugar ingresar como root y ejecutar los siguientes comandos para actualizar el repo e instalar wireguard
+
 **_apt-get update_**
 
 **_apt-get install wireguard_**
 
-Ingresar al directorio
+Posteriormente, Ingresar al directorio
 
 **_/etc/wireguard_**
 
