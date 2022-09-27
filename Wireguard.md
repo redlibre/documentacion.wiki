@@ -85,3 +85,4 @@ y compare la informacion que aparecera por pantalla con esta salida
    transfer: 15.23 KiB received, 23.57 KiB sent
    persistent keepalive: every 30 seconds
 ```
+Lo cual es indicativo de que la interfaz esta arriba conectada y de que existe trafico bi-direccional (fluctuacion en aumento de transfer y received)
