@@ -26,7 +26,7 @@ Luego ya existiendo la clave privada se procede a crear la clave publica
 
 _**cat /etc/wireguard/private.key | wg pubkey | tee /etc/wireguard/public.key**_
 
-Luego para ver los archivos creados hacer un ls -la en el directorio /etc/wireguard
+Luego para ver los archivos creados hacer un _ls -la_ en el directorio /etc/wireguard
 
 _**cd /etc/wireguard**_
 _**ls -al**_
