@@ -43,16 +43,16 @@ _**/etc/wireguard**_
 con el siguiente contenido
 
 ###########################
-[Interface]
-PrivateKey = el_contenido_del_archivo_private
-Address = 10.X.Y.Z/24
-DNS = 8.8.8.8
+_[Interface]_
+_PrivateKey = el_contenido_del_archivo_private_
+_Address = 10.X.Y.Z/24_
+_DNS = 8.8.8.8_
 
-[Peer]
-PublicKey = 4MknZteup+Q9NC27mYQIBkYYxyX6aNDtOvVnm2vDUws= 
-AllowedIPs = 0.0.0.0/0
-Endpoint = 190.97.171.10:52962
-PersistentKeepalive = 30
+_[Peer]_
+_PublicKey = 4MknZteup+Q9NC27mYQIBkYYxyX6aNDtOvVnm2vDUws= _
+_AllowedIPs = 0.0.0.0/0_
+_Endpoint = 190.97.171.10:52962_
+_PersistentKeepalive = 30_
 #############################
 
 Con respecto a la seccion, [Interface]
