@@ -93,3 +93,7 @@ Lo cual es indicativo de que la interfaz esta arriba conectada y de que existe t
 
 Wireguard Windows
 -----------
+
+Configurar el paquete de software VPN Wireguard en Windows requiere del siguiente instalador.
+
+> [Instalador](https://www.wireguard.com/install/)
