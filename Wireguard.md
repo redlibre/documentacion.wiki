@@ -93,6 +93,8 @@ y compare la información que aparecera por pantalla con esta salida
 ```
 Lo cual es indicativo de que la interfaz esta arriba conectada y de que existe trafico bi-direccional (fluctuacion en aumento de transfer y received)
 
+_Recuerde que una vez que el servicio se encuentre operativo todos los puertos TCP y UDP que ud tenga listando como servicio en el equipo que va a levantar el tunel estaran sirviendo directamente a Internet por lo que se aconseja tomar todas los resguardos necesarios para evitar problemas de seguridad_
+
 
 Wireguard Windows
 -----------
