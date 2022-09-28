@@ -62,9 +62,12 @@ En el campo , PrivateKey = - debe especificar la clave privada que se genero en 
 
 > /etc/wireguard/private
 
-En el campo, Address = - esta direccion sera asignada al momento de la contratacion momento en el cual se le requerira el contenido del archivo
+En el campo, Address = - esta dirección sera asignada al momento de la contratación como tambien se requerira el contenido del archivo
 
 > /etc/wireguard/public.key
+
+y se enviara la IP Publica fija con la fecha de expiracion del plan contratado
+
 
 Para que lo registremos como usuario.
 
