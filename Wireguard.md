@@ -89,3 +89,7 @@ y compare la información que aparecera por pantalla con esta salida
    persistent keepalive: every 30 seconds
 ```
 Lo cual es indicativo de que la interfaz esta arriba conectada y de que existe trafico bi-direccional (fluctuacion en aumento de transfer y received)
+
+
+Wireguard Windows
+-----------
