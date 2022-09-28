@@ -94,6 +94,10 @@ Lo cual es indicativo de que la interfaz esta arriba conectada y de que existe t
 Wireguard Windows
 -----------
 
-Configurar el paquete de software VPN Wireguard en Windows requiere del siguiente instalador.
+Compatibilidad Windows 7, 8.1, 10, 11, 2008R2, 2012R2, 2016, 2019, 2022
 
-> [Instalador](https://www.wireguard.com/install/)
+Configurar el paquete de software VPN Wireguard en Windows requiere del siguiente instalador el cual puede descagar desde aqui
+
+> https://www.wireguard.com/install/
+
+Una vez descargado e instalado siga las instrucciones del wizard
