@@ -1,5 +1,3 @@
-### Bienvenido al Wiki de Wireguard
-
 _Aqui obtendras informacion tecnica de como conectar desde diferentes tipos de clientes (Linux, Windows, Mikrotik Router u otros) hasta nuestros servicios de IP Publica fija mediante una conexion VPN cifrada con Wireguard._
 
 Wireguard Linux
