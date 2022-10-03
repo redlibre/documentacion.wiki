@@ -117,6 +117,13 @@ Mikrotik ROS7.X
 
 > En Desarrollo
 
+Ingresar al CLI de ROS Mikrotik (New Terminal) y ejecutar
+
+
+>**_/interface/wireguard/add_**
+
+
+
 iOS iPhone
 -----------
 
