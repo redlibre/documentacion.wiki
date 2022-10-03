@@ -126,11 +126,12 @@ el comando anterior va a crear una nueva interface con el nombre **_wireguard1_*
 
 Luego ejecutar
 
->**_/interface/wireguard/peers_**
 
->**_add endpoint-address=190.97.171.10 endpoint-port=52962 interface=wireguard1 public-key="4MknZteup+Q9NC27mYQIBkYYxyX6aNDtOvVnm2vDUws="_**
+>_/interface/wireguard/peers_
 
-este comando agrega nuestro gateway endpoint VPN wireguard, indica el puerto , la interface y la clave publica del endpoint
+>_add endpoint-address=190.97.171.10 endpoint-port=52962 interface=wireguard1 public-key="4MknZteup+Q9NC27mYQIBkYYxyX6aNDtOvVnm2vDUws="_
+
+este comando agrega nuestro gateway endpoint VPN wireguard, indica el puerto , la interface y la clave publica del endpoint (el comando va todo en una sola linea, se muestra cortado aqui dado el ancho fijo que provee la pagina del wiki)
 
 
 
