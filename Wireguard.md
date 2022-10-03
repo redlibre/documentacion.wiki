@@ -1,6 +1,6 @@
 _Aqui obtendras informacion tecnica de como conectar desde diferentes tipos de clientes (Linux, Windows, Mikrotik Router u otros) hasta nuestros servicios de IP Publica fija mediante una conexion VPN cifrada con Wireguard._
 
-Wireguard Linux
+Linux
 -----------
 
 Este pagina indica los pasos para conectar a nuestro servicio de IP Publica Fija via cliente Wireguard desde una maquina con Debian 11 Bullseye
@@ -96,7 +96,7 @@ Lo cual es indicativo de que la interfaz esta arriba conectada y de que existe t
 _Recuerde que una vez que el servicio se encuentre operativo todos los puertos TCP y UDP que ud tenga listando como servicio en el equipo que va a levantar el tunel estaran sirviendo directamente a Internet por lo que se aconseja tomar todas los resguardos necesarios para evitar problemas de seguridad_
 
 
-Wireguard Windows
+Windows
 -----------
 
 Compatibilidad Windows 7, 8.1, 10, 11, 2008R2, 2012R2, 2016, 2019, 2022
@@ -107,12 +107,12 @@ Configurar el paquete de software VPN Wireguard en Windows requiere del siguient
 
 Una vez descargado e instalado siga las instrucciones del wizard
 
-WireGuard Mikrotik ROS7.X
+Mikrotik ROS7.X
 -----------
 
 > En Desarrollo
 
-WireGuard iOS iPhone
+iOS iPhone
 -----------
 
 > En Desarrollo
