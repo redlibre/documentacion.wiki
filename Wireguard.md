@@ -66,10 +66,8 @@ En el campo, Address = - esta dirección sera asignada al momento de la contrata
 
 > /etc/wireguard/public.key
 
-y se enviara la IP Publica fija con la fecha de expiracion del plan contratado
+que fue creado previamente y se enviara la IP Pública fija con la fecha de expiración del plan contratado para que lo registremos como usuario.
 
-
-Para que lo registremos como usuario.
 
 En la seccion **[Peer]** todo lo que aparece es de produccion por lo tanto puede ser usando tal como se muestra
 
