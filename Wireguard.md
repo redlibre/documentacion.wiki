@@ -115,7 +115,12 @@ Una vez descargado e instalado siga las instrucciones del wizard
 Mikrotik ROS7.X
 -----------
 
-> En Desarrollo
+En esta sección se realizaran configuraciones para conectar con nuestro servicio VPN Wireguard mediante un Router Mikrotik con ROS7.X, para ello es necesario contar con acceso via winbox o via ssh al equipo a configurar, suponiendo que el router Mikrotik posee:
+
+- IP via DHCP en el segmento 192.168.1.0/24
+- IP gateway de la red interna 192.168.1.1
+- IP asignada luego de la contratacion de algun plan: 10.128.1.15/24
+
 
 Ingresar al CLI de ROS Mikrotik (New Terminal) y ejecutar
 
