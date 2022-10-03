@@ -107,6 +107,10 @@ Configurar el paquete de software VPN Wireguard en Windows requiere del siguient
 
 Una vez descargado e instalado siga las instrucciones del wizard
 
+WireGuard Mikrotik ROS7.X
+-----------
+
+> En Desarrollo
 
 Parametros Produccion
 -----------
