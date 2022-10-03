@@ -124,6 +124,14 @@ Ingresar al CLI de ROS Mikrotik (New Terminal) y ejecutar
 
 el comando anterior va a crear una nueva interface con el nombre **_wireguard1_** con su correspondiente clave pública y privada ademas del puerto escucha de manera automatica
 
+Luego ejecutar
+
+>**_/interface/wireguard/peers_**
+
+>**_add endpoint-address=190.97.171.10 endpoint-port=52962 interface=wireguard1 public-key="4MknZteup+Q9NC27mYQIBkYYxyX6aNDtOvVnm2vDUws="_**
+
+este comando agrega nuestro gateway endpoint VPN wireguard, indica el puerto , la interface y la clave publica del endpoint
+
 
 
 iOS iPhone
