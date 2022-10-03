@@ -122,6 +122,8 @@ Ingresar al CLI de ROS Mikrotik (New Terminal) y ejecutar
 
 >**_/interface/wireguard/add_**
 
+el comando anterior va a crear una nueva interface con el nombre **_wireguard1_** con su correspondiente clave pública y privada ademas del puerto escucha de manera automatica
+
 
 
 iOS iPhone
