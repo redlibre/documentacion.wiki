@@ -100,7 +100,7 @@ Con este comando
 detiene el servicio wireguard junto con la interface
 
 
-_Recuerde que una vez que el servicio se encuentre operativo todos los puertos TCP y UDP que ud tenga listando como servicio en el equipo que va a levantar el tunel estaran sirviendo directamente a Internet por lo que se aconseja tomar todas los resguardos necesarios para evitar problemas de seguridad_
+_Recuerde que una vez conectado a alguno de nuestros gateway VPN (OpenVPN o Wireguard), todos los puertos TCP y UDP que ud tenga listando como servicio en el equipo que va a levantar el tunel estaran sirviendo directamente a Internet por lo que se aconseja tomar todas los resguardos necesarios para evitar problemas de seguridad_
 
 
 Windows
