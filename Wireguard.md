@@ -119,7 +119,7 @@ En esta sección se realizaran configuraciones para conectar con nuestro servici
 
 - IP via DHCP en el segmento 192.168.1.0/24
 - IP gateway de la red interna 192.168.1.1
-- IP asignada luego de la contratacion de algun plan: 10.128.1.15/24
+- IP asignada luego de la contratacion de algun plan: ej. 10.128.1.15/24
 
 
 Ingresar al CLI de ROS Mikrotik (New Terminal) y ejecutar
@@ -137,6 +137,30 @@ Luego ejecutar
 >_add endpoint-address=190.97.171.10 endpoint-port=52962 interface=wireguard1 public-key="4MknZteup+Q9NC27mYQIBkYYxyX6aNDtOvVnm2vDUws="_
 
 este comando agrega nuestro gateway endpoint VPN wireguard, indica el puerto , la interface y la clave publica del endpoint (el comando va todo en una sola linea, se muestra cortado aqui dado el ancho fijo que provee la pagina del wiki)
+
+A continuacion corresponde asignar la direccion IP de la interface _wireguard1_ y que fue asignada al principio de esta sección:
+
+> **_/ip/address_**
+
+> **_add address=10.128.1.15/24 interface=wireguard1_**
+
+Por ultimo se debe crear una ruta estatica para enviar todo el trafico por la ip del gw que soporta la interface wireguard
+
+> **_/ip/route_**
+
+> **_add dst-address=0.0.0.0/0 gateway=10.128.1.1
+
+y asignarle una distancia 2 al gateway por default que asigno el dhcp-client
+
+> **_/ip/dhcp-client_**
+
+> **_set  default-route-distance=2_**
+
+Para finalizar agregar esta ruta estatica para asegurar que el EndPoint wireguard sea alcanzado por la default de la red interna
+
+> **_/ip/route_**
+
+> **_add dst-address=190.97.171.10 gateway=192.168.1.1_**
 
 
 
