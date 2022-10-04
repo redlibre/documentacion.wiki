@@ -148,7 +148,7 @@ Por ultimo se debe crear una ruta estatica para enviar todo el trafico por la ip
 
 > **_/ip/route_**
 
-> **_add dst-address=0.0.0.0/0 gateway=10.128.1.1
+> **_add dst-address=0.0.0.0/0 gateway=10.128.1.1_**
 
 y asignarle una distancia 2 al gateway por default que asigno el dhcp-client
 
