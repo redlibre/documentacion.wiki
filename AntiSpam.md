@@ -8,4 +8,7 @@ El principio de funcionamiento es el siguiente:
 
 2.-Una vez hecho el paso 1.- todos los email's que sean enviados hacia @example.cl ingresaran en nuestro sistema de antiVirus AntiSPAM, si se detecta Spam o Virus en estos email entrantes seran notificados a los destinatarios mediante una advertencia en el Subject: con el nombre SPAM:SPAM para que posteriormente sean separados y aislados por el cliente
 
-3.-El paso anterior es posible dado que el cliente que contrate el servicio debe especificar a que direccion IP debemos enviar los "Good Emails" ya procesados y filtrados libres de SPAM o Virus
+3.-El paso anterior es posible dado que el cliente que contrate el servicio debe especificar a que direccion IP debemos despachar los "Good Emails" ya procesados y filtrados libres de SPAM o Virus
+
+
+Este servicio solo es de entrada, es decir- los servicios de recepcion de correo electronico ya sea mediante IMAP o POP3 siguen funcionando de la misma manera como estaban configurados, los email's salientes seguiran siendo manejados y administrados por el SMTP original del cliente.
