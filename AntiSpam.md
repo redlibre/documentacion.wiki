@@ -11,4 +11,4 @@ El principio de funcionamiento es el siguiente:
 3.-El paso anterior es posible dado que el cliente que contrate el servicio debe especificar a que direccion IP debemos despachar los "Good Emails" ya procesados y filtrados libres de SPAM o Virus
 
 
-Este servicio solo es de entrada, es decir- los servicios de recepcion de correo electronico ya sea mediante IMAP o POP3 siguen funcionando de la misma manera como estaban configurados, los email's salientes seguiran siendo manejados y administrados por el SMTP original del cliente.
+Este servicio solo es de entrada, es decir- los servicios de recepcion de correo electronico ya sea mediante IMAP o POP3 siguen funcionando de la misma manera como estaban configurados, los email's salientes seguiran siendo manejados y administrados por el SMTP original del cliente. Los mismo sucedera con la recepcion de correos electronicos, seguiran siendo manejados y adminsitrados por el cliente o su servidor de email's-
