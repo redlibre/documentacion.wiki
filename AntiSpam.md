@@ -6,7 +6,7 @@ El principio de funcionamiento es el siguiente:
 
 - 190.97.170.254 (mgw1.redlibre.cl)
 
-2.-Una vez hecho el paso 1.- todos los email's que sean enviados hacia @example.cl ingresaran en nuestro sistema de antiVirus AntiSPAM, si se detecta Spam o Virus en estos email entrantes seran notificados a los destinatarios mediante una advertencia en el Subject: con el nombre SPAM:SPAM para que posteriormente sean separados y aislados por el cliente
+2.-Una vez hecho el paso 1.- todos los email's que sean enviados hacia @example.cl ingresaran en nuestro sistema de antiVirus AntiSPAM, si se detecta Spam o Virus en estos email entrantes seran notificados a los destinatarios mediante una advertencia en el Subject: con el nombre SPAM:SPAM para que posteriormente sean separados y aislados por el recipiente o destinatario.
 
 3.-Por ultimo, el cliente que contrate el servicio debe especificar a que direccion IP debemos despachar los "Good Emails" ya procesados y filtrados libres de SPAM o Virus ademas tambien debe especificar en su SMTP permitir relay de correo desde la direccion IP 190.97.170.254 o mgw1.redlibre.cl (en postfix archivo main.cf seccion networks.)
 
