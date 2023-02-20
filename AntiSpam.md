@@ -13,5 +13,5 @@ El principio de funcionamiento es el siguiente:
 - 190.97.170.254 o mgw1.redlibre.cl (en postfix archivo main.cf seccion networks.)
 
 
-Este servicio solo es de entrada, es decir- los servicios de recepcion de correo electronico ya sea mediante IMAP o POP3 siguen funcionando de la misma manera como estaban configurados con anterioridad a la contratacion de nuestro AntiSPAM cloud, los email's salientes seguiran manejados y administrados por el SMTP original del cliente. 
+Este servicio solo es de entrada, es decir- los servicios de recepcion de correo electronico ya sea mediante IMAP o POP3 siguen funcionando de la misma manera como estaban configurados con anterioridad a la contratacion de nuestro AntiSPAM cloud, los email's salientes seguiran manejados y administrados por el SMTP o el servicio Submissions original del cliente.
 
