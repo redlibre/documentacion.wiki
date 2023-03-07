@@ -197,4 +197,14 @@ luego ir al menu de VPN-->Wireguard, click boton verde "Add Tunnel", click boton
 Luego en "Interface addresses" escribir la direccion IP asignada al tunel que sera enviada via email. finalmente "save tunnel"
 
 
+Posteriormente ir a
+
+>**VPN / WireGuard / Peers**
+
+click en boton verde "Add Peer", en el combo box "Tunnel" seleccionar el tunel recientemente creado, luego DES-Seleccionar "Dynamic Endpoint", en "Endpoint" colocar la IP de nuestro GW: 190.97.168.110, Keep Alive :30 , publick key escribir la llave publica que sera enviada por email, por ultimo en "Allowed IPs" escribir
+
+>**0.0.0.0/0**
+
+Click boton azul "Save Peer"
+
 
