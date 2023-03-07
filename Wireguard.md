@@ -191,3 +191,8 @@ pfSense 2.6 CE
 Instalar el paquete wireguard desde 
 
 >**System / Package Manager / Available Packages**
+
+luego ir al menu de VPN-->Wireguard, click boton verde "Add Tunnel", click boton azul "Generate" New Keys. luego en interface address escribir la direccion IP asignada al tunel que sera enviada via email. finalmente "save tunnel"
+
+
+
