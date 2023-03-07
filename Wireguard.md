@@ -207,4 +207,21 @@ click en boton verde "Add Peer", en el combo box "Tunnel" seleccionar el tunel r
 
 Click boton azul "Save Peer"
 
+En el menu:
 
+>**Interfaces / Interface Assignments**
+
+
+Asignar la interface del nuevo tuneel a OPT1, click en "save"
+
+Finalmente ir a:
+
+>**System / Routing / Gateways**
+
+Gateways boton verde "Add"
+
+Interface "OPT1"
+
+Gateway: la ip del gw que sera enviada por email
+
+click en boton celeste "Display Advanced" y DES-seleccionar "Use non-local gateway", Save
