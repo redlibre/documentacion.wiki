@@ -183,3 +183,11 @@ Parametros Producción
 >**PublicKey = iamzYqsOlKSjtOiUWQN0Wi21Icj/joXX2YM0dyvg0WU=**
 
 >**Endpoint = 190.97.171.11:52962**
+
+
+pfSense 2.6 CE
+-----------
+
+Instalar el paquete wireguard desde 
+
+>**System / Package Manager / Available Packages**
