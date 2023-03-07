@@ -192,7 +192,9 @@ Instalar el paquete wireguard desde
 
 >**System / Package Manager / Available Packages**
 
-luego ir al menu de VPN-->Wireguard, click boton verde "Add Tunnel", click boton azul "Generate" New Keys. luego en interface address escribir la direccion IP asignada al tunel que sera enviada via email. finalmente "save tunnel"
+luego ir al menu de VPN-->Wireguard, click boton verde "Add Tunnel", click boton azul "Generate" New Keys, una vez generadas las nuevas keys hacer click en "Public key for this tunnel. (Copy)" Copy y enviar esta llave publica por email (hostmaster [at] redlibre.cl)
+
+Luego en "Interface addresses" escribir la direccion IP asignada al tunel que sera enviada via email. finalmente "save tunnel"
 
 
 
