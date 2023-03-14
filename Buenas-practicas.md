@@ -9,7 +9,7 @@ Para detectar un servidor DNS abierto y recursivo, puedes seguir los siguientes 
 
 >**nslookup www.google.com**
 
-    Observa la respuesta del comando. Si el servidor DNS que se muestra en la respuesta es diferente al servidor DNS del proveedor de Internet o de otra fuente confiable, es posible que estés utilizando un servidor DNS recursivo abierto.
+Observa la respuesta del comando. Si el servidor DNS que se muestra en la respuesta es diferente al servidor DNS del proveedor de Internet o de otra fuente confiable, es posible que estés utilizando un servidor DNS recursivo abierto.
 
     Para confirmar si el servidor DNS es abierto y recursivo, intenta hacer una consulta DNS sobre un nombre de dominio inexistente, utilizando el siguiente comando:
 
