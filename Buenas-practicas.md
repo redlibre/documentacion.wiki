@@ -5,9 +5,11 @@ DNS
 --------
 Para detectar un servidor DNS abierto y recursivo, puedes seguir los siguientes pasos:
 
- Abre una ventana del símbolo del sistema en Windows o una terminal en Linux/Mac. Escribe el siguiente comando para realizar una consulta DNS en un nombre de dominio conocido (por ejemplo, [www.google.com](http://www.google.com/)):
+ Abre una ventana del símbolo del sistema en Windows o una terminal en Linux/Mac. Escribe el siguiente comando para realizar una consulta DNS en la direccion IP del servidores y en un nombre de dominio conocido (por ejemplo, [www.google.com](http://www.google.com/)):
 
->**nslookup www.google.com**
+>**nslookup - IP_SERV_DNS**
+
+>**>www.google.com**
 
 Observa la respuesta del comando. Si el servidor DNS que se muestra en la respuesta es diferente al servidor DNS del proveedor de Internet o de otra fuente confiable, es posible que estés utilizando un servidor DNS recursivo abierto.
 
