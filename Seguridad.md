@@ -27,11 +27,4 @@ se encuentran abiertos, por lo tanto se recomiendo cerrarlos en el host que term
 
 Lo ideal seria cerrar todo de entrada y permitir solo los puertos que necesiten utilizar como se hace en el modo 2, para esto ultimo tambien los invitamos a enviarnos un email con el listado de puertos que desean habilitar.
 
-Tambien queremos contarles que dentro de las mejoras que estamos proyectando se encuentra:
-
-- Habilitacion de "Host Security Service": tendra por objetivo scanear posibles vulnerabilidades con una frecuencia trimestral en los hosts con ip publica fija a solicitud de clientes.
-- Servicio de envio y recepcion de correo electronico mediante Mail-Gateway AntiSpam/Antivirus para quienes posean una infraestructura de email dentro de su organizacion y que utilizen nuestras IP publicas.
-
-Lo anterior con un descuento del 50% por sobre le precio publicado en la pagina para nuestros clientes y asociados.
-
 Por favor cualquier duda o consulta al email info@redlibre.cl 
