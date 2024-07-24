@@ -114,7 +114,7 @@ La siguiente configuracion adicional es para habilitar que solo el trafico que v
     Table = 64111
     PostUp = ip -4 rule add from 172.X.Y.Z table 64111
     PostUp = iptables -I OUTPUT -s 172.X.Y.Z ! -o %i -j DROP
-    PostDown = ip -4 rule del from 172.X.Y.Z table 55999
+    PostDown = ip -4 rule del from 172.X.Y.Z table 64111
     PostDown = iptables -D OUTPUT -s 172.X.Y.Z ! -o %i -j DROP
 
 
