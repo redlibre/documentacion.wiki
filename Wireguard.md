@@ -98,7 +98,35 @@ Con este comando
 detiene el servicio wireguard junto con la interface
 
 
-_Recuerde que una vez conectado a alguno de nuestros gateway VPN (OpenVPN o Wireguard), todos los puertos TCP y UDP que ud tenga listando como servicio en el equipo que va a levantar el tunel estaran sirviendo directamente a Internet por lo que se aconseja tomar todas los resguardos necesarios para evitar problemas de seguridad_
+_Recuerde que una vez conectado a alguno de nuestros gateways VPN (Wireguard), todos los puertos TCP y UDP que ud tenga listando como servicio en el equipo que va a levantar el tunel estaran sirviendo directamente a Internet por lo que se aconseja tomar todas los resguardos necesarios para evitar problemas de seguridad_
+
+
+
+## Split Tunel
+
+La siguiente configuracion adicional es para habilitar que solo el trafico que va hacia la IP publica fija via tunel sea procesado por la interfaz vpn wireguard y todo lo demas siga utilizando el gateway original de la red.
+
+
+    [Interface]
+    PrivateKey = XXXX...
+    Address = 172.X.Y.Z/30
+    DNS = 8.8.8.8
+    Table = 64111
+    PostUp = ip -4 rule add from 172.X.Y.Z table 64111
+    PostUp = iptables -I OUTPUT -s 172.X.Y.Z ! -o %i -j DROP
+    PostDown = ip -4 rule del from 172.X.Y.Z table 55999
+    PostDown = iptables -D OUTPUT -s 172.X.Y.Z ! -o %i -j DROP
+
+
+    [Peer]
+    PublicKey = XXXX... 
+    AllowedIPs = 0.0.0.0/0
+    Endpoint = IP_DEL_GW_Wireguard:53241
+    PersistentKeepalive = 30
+
+
+De esta manera por ej. si desde la maquina donde se esta levantando el tunel quisiera navegar a algun sitio de Internet entonces va a salir con su IP original la cual fue provista por el actual ISP (ip dinamica), PERO si por ejemplo esta misma maquina lista un servicio web u otro servicio el trafico de vuelta se enrutara por el tunel saliendo con la IP publica fija que le hemos asignado.
+
 
 
 Windows
