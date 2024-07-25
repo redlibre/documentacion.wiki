@@ -197,20 +197,6 @@ iOS iPhone
 
 > En Desarrollo
 
-Parametros Producción
------------
-
-**Gateway 1**
-
->**PublicKey = 4MknZteup+Q9NC27mYQIBkYYxyX6aNDtOvVnm2vDUws=**
-
->**Endpoint = 190.97.171.10:52962**
-
-**Gateway 2**
-
->**PublicKey = iamzYqsOlKSjtOiUWQN0Wi21Icj/joXX2YM0dyvg0WU=**
-
->**Endpoint = 190.97.171.11:52962**
 
 
 pfSense 2.6 CE
