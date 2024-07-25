@@ -52,7 +52,7 @@ DNS = 8.8.8.8
 [Peer]
 PublicKey = 4MknZteup+Q9NC27mYQIBkYYxyX6aNDtOvVnm2vDUws=
 AllowedIPs = 0.0.0.0/0
-Endpoint = 190.97.171.10:52962
+Endpoint = IP_DEL_GATEWAY:PUERTO
 PersistentKeepalive = 30
 ```
 
