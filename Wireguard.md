@@ -127,16 +127,19 @@ La siguiente configuracion adicional es para habilitar que solo el trafico que v
 
 De esta manera por ej. si desde la maquina donde se esta levantando el tunel quisiera navegar a algun sitio de Internet entonces va a salir con su IP original la cual fue provista por el actual ISP (ip dinamica), PERO si por ejemplo esta misma maquina lista un servicio web u otro servicio el trafico de vuelta se enrutara por el tunel saliendo con la IP publica fija que le hemos asignado.
 
-##split tunnel mikrotik
+## Split tunnel mikrotik
+
+Este setup funciona en ROS7.X, la idea es que solo el trafico hacia la interfaz con la ip publica ingrese y se devuelva por el tunel wireguard y que todo el demas trafico siga por el actual acceso a Internet, en el ejemplo
+
+- interfaz wireguard: wg1
+- direccion IP de interface wg1=172.16.1.2/30
+- direccion IP gateway tunel 172.16.1.1
 
 
-  /routing/table/add name=via_wireguard fib
-
-  /ip/firewall/mangle/add chain=prerouting in-interface=wg1 action=mark-connection new-connection-mark=wg_conn passthrough=yes
-
-  /ip/firewall/mangle/add chain=output connection-mark=wg_conn action=mark-routing new-routing-mark=via_wireguard passthrough=no
-
-  /ip/route/add dst-address=0.0.0.0/0 gateway=10.197.1.1 routing-table=via_wireguard distance=10
+* /routing/table/add name=via_wireguard fib
+* /ip/firewall/mangle/add chain=prerouting in-interface=wg1 action=mark-connection new-connection-mark=wg_conn passthrough=yes
+* /ip/firewall/mangle/add chain=output connection-mark=wg_conn action=mark-routing new-routing-mark=via_wireguard passthrough=no
+* /ip/route/add dst-address=0.0.0.0/0 gateway=172.16.1.1 routing-table=via_wireguard distance=10
 
 
 Windows
