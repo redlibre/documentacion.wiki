@@ -140,7 +140,7 @@ Este setup funciona en ROS7.X, la idea es que solo el trafico hacia la interfaz 
 * /ip/firewall/mangle/add chain=prerouting in-interface=wg1 action=mark-connection new-connection-mark=wg_conn passthrough=yes
 * /ip/firewall/mangle/add chain=output connection-mark=wg_conn action=mark-routing new-routing-mark=via_wireguard passthrough=no
 * /ip/route/add dst-address=0.0.0.0/0 gateway=172.16.1.1 routing-table=via_wireguard distance=10
-* /interface/wireguard/peers/set allowed-address="0.0.0.0/0"
+* /interface/wireguard/peers/set allowed-address="0.0.0.0/0" interface=wg1
 
 
 Windows
