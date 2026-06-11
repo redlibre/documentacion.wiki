@@ -143,6 +143,9 @@ Este setup funciona en ROS7.X, la idea es que solo el trafico hacia la interfaz 
 * /interface/wireguard/peers/set allowed-address="0.0.0.0/0" interface=wg1
 
 
+*  /ip firewall mangle add chain=prerouting action=mark-routing new-routing-mark=via_wireguard connection-mark=wg_conn in-interface=bridge passthrough=no comment="return DNAT hacia tunel wg"
+
+
 Windows
 -----------
 
