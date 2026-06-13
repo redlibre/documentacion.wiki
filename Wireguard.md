@@ -131,19 +131,70 @@ De esta manera por ej. si desde la maquina donde se esta levantando el tunel qui
 
 Este setup funciona en ROS7.X, la idea es que solo el trafico hacia la interfaz con la ip publica ingrese y se devuelva por el tunel wireguard y que todo el demas trafico siga por el actual acceso a Internet, en el ejemplo
 
-- interfaz wireguard: wg1
-- direccion IP de interface wg1=172.16.1.2/30
-- direccion IP gateway tunel 172.16.1.1
+ ---
 
+  ## Solución
 
-* /routing/table/add name=via_wireguard fib
-* /ip/firewall/mangle/add chain=prerouting in-interface=wg1 action=mark-connection new-connection-mark=wg_conn passthrough=yes
-* /ip/firewall/mangle/add chain=output connection-mark=wg_conn action=mark-routing new-routing-mark=via_wireguard passthrough=no
-* /ip/route/add dst-address=0.0.0.0/0 gateway=172.16.1.1 routing-table=via_wireguard distance=10
-* /interface/wireguard/peers/set allowed-address="0.0.0.0/0" interface=wg1
+  > [!IMPORTANT]
+  > Reemplaza los placeholders antes de aplicar:
+  > - `<LAN>` → interfaz LAN (ej: `bridge`)
+  > - `<IP_HOST_LAN>` → IP del equipo destino
+  > - `<PUERTO_PUB>` → puerto que entra por el túnel
+  > - `<PUERTO_SVC>` → puerto del servicio en el host
 
+  ### 1. Tabla de ruteo y default route del túnel
 
-*  /ip firewall mangle add chain=prerouting action=mark-routing new-routing-mark=via_wireguard connection-mark=wg_conn in-interface=bridge passthrough=no comment="return DNAT hacia tunel wg"
+  ```routeros
+  /routing/table/add name=via_wireguard fib
+  /ip/route/add dst-address=0.0.0.0/0 gateway=172.16.1.1 routing-table=via_wireguard distance=10
+  /interface/wireguard/peers/set [find interface=wg1] allowed-address=0.0.0.0/0
+  ```
+
+  ### 2. Marcado y policy-routing (mangle)
+
+  ```routeros
+  # Marcar las conexiones que entran por el túnel
+  /ip/firewall/mangle/add chain=prerouting in-interface=wg1 \
+      action=mark-connection new-connection-mark=wg_conn passthrough=yes
+
+  # Retorno del tráfico PROPIO del router
+  /ip/firewall/mangle/add chain=output connection-mark=wg_conn \
+      action=mark-routing new-routing-mark=via_wireguard passthrough=no
+
+  # Retorno del tráfico REENVIADO (DNAT) -> de vuelta por el túnel
+  /ip/firewall/mangle/add chain=prerouting in-interface=<LAN> connection-mark=wg_conn \
+      action=mark-routing new-routing-mark=via_wireguard passthrough=no \
+      comment="return DNAT hacia tunel wg"
+  ```
+
+  ### 3. MSS clamp (MTU del túnel 1420 → MSS 1380)
+
+  ```routeros
+  /ip/firewall/mangle/add chain=forward protocol=tcp tcp-flags=syn \
+      action=change-mss new-mss=1380 out-interface=wg1 comment="MSS clamp wg egress"
+  /ip/firewall/mangle/add chain=forward protocol=tcp tcp-flags=syn \
+      action=change-mss new-mss=1380 in-interface=wg1 comment="MSS clamp wg ingress"
+  ```
+
+  ### 4. El port-forward (DNAT)
+
+  ```routeros
+  /ip/firewall/nat/add chain=dstnat protocol=tcp dst-address=172.16.1.2 \
+      dst-port=<PUERTO_PUB> action=dst-nat to-addresses=<IP_HOST_LAN> to-ports=<PUERTO_SVC>
+  ```
+
+  ### 5. ⭐ Desactivar fasttrack + limpiar conntrack ⭐
+
+  ```routeros
+  /ip/firewall/filter/disable [find action=fasttrack-connection]
+  /ip/firewall/connection/remove [find]
+  ```
+
+  > [!CAUTION]
+  > `connection/remove [find]` limpia **toda** la tabla de conexiones (las fasttrackeadas persisten ~24 h). Corta momentáneamente las sesiones activas — inofensivo, pero que no te sorprenda.
+
+  ---
+
 
 
 Windows
